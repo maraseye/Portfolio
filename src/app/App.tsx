@@ -45,6 +45,7 @@ export default function App() {
 
   useKeys({
     Escape: () => go('home'),
+    Backspace: () => go('home'),
   });
 
   const Screen = SCREENS[screen];
